@@ -1,0 +1,246 @@
+/* Resetăm marginile default */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    height: 100vh;
+}
+
+/* Titlul principal */
+h1 {
+    font-size: 3rem;
+    margin-top: 100px;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Paragrafe */
+p {
+    font-size: 1.5rem;
+    background: rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #ffdd57; /* galben când treci cu mouse-ul */
+    text-decoration: underline;
+}
+
+/* Formulare */
+form {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    max-width: 400px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+button {
+    background: #d4a373;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c58c5c;
+}
+
+/* Header mare */
+.hero {
+    background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Overlay transparent peste imagine */
+.overlay {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+.overlay h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.overlay p {
+    font-size: 1.5rem;
+}
+
+/* Header meniu */
+.menu-header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #6b4226; /* maro cafea */
+    color: white;
+}
+
+/* Secțiunea meniu cu fundal semi-transparent */
+.menu-section {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+}
+
+/* Fiecare produs */
+.menu-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 1px solid #ccc;
+    padding: 15px 0;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+.menu-info {
+    text-align: left;
+}
+
+.menu-info h2 {
+    margin: 0 0 5px 0;
+    color: white;
+}
+
+.menu-info p {
+    margin: 0;
+    font-weight: bold;
+    color: #ffdd57;
+}
+
+.menu-img img {
+    width: 150px;
+    height: 120px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* -------- Responsive Design -------- */
+@media (max-width: 600px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px 0;
+        font-size: 1.1rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+        margin-top: 50px;
+    }
+
+    p {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    form {
+        width: 90%;
+    }
+
+    .overlay h1 {
+        font-size: 2rem;
+    }
+    .overlay p {
+        font-size: 1rem;
+    }
+
+    .menu-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu-img img {
+        margin-top: 10px;
+        width: 80%;
+        height: auto;
+    }
+}
+.about-section {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 40px 20px;
+    background: #f5f5f5;
+    border-radius: 15px;
+    color: #333;
+}
+
+.about-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.about-info {
+    flex: 1;
+    min-width: 250px;
+}
+
+.about-info h2 {
+    margin-top: 0;
+    color: #222;
+}
+
+.about-img img {
+    width: 250px;
+    border-radius: 10px;
+    object-fit: cover;
+}
